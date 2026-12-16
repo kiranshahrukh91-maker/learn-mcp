@@ -49,8 +49,12 @@ Opening the live URL in a browser shows "Method not allowed". That is normal, be
 
 I learned to built a custom MCP server in order to connect a client(agent/coding agent) with the tools which I can offer on Cloud. We tested it againt 20 concurrent calls and for each request the new MCP was built so that eery request should standalone.
 
+## Practice questions
+
+Practice: 1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C, 11 B, 12 C, 13 B, 14 A, 15 C
+
 ## Reflection
 
-- What I learned: How to build a custom MCP server
-- What was hard and how I got past it: First tie connection was a bit difficult when I opened up MCP inspector but with the guide provided in the step ,I went through it.
+- What I learned: How to build a custom MCP server and deploy them on Cloudflare.
+- What was hard and how I got past it: First time connection was a bit difficult when I opened up MCP inspector but with the guide provided in the step ,I went through it.
 - What I will learn next on my own: I would learn how i can add more tools inside my server.
