@@ -1,5 +1,7 @@
 Live MCP URL: https://learn-mcp-step-01.kiranshahrukh91.workers.dev/mcp
 
+Status: step 01 completed on 16 December 2026 (tag `step-01-done`).
+
 # Step 01 notes: Hello World
 
 A small remote MCP server on Cloudflare Workers. It has two read-only tools and no sign-in yet (sign-in comes in step 04):
