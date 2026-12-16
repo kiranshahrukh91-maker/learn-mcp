@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": ["es2024"],
+    "module": "es2022",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noUncheckedIndexedAccess": true
+  },
+  // Dot folders are skipped by wildcards, so .cloudflare/types (the Worker
+  // runtime types and Env, written by `cf workers types`) is listed by name.
+  // Tests have their own tsconfig in test/, because they also need the
+  // Vitest plugin's types for the cloudflare:workers test helpers.
+  "include": ["src", "cloudflare.config.ts", "vite.config.ts", "vitest.config.ts", ".cloudflare/types"]
+}
