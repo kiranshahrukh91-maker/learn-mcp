@@ -1,0 +1,8 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    // Adds the types for `cloudflare:workers` as the Vitest plugin provides it.
+    "types": ["@cloudflare/vitest-plugin/types", "node"]
+  },
+  "include": ["./**/*.ts", "../.cloudflare/types"]
+}
